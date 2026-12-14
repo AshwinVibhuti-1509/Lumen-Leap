@@ -1,5 +1,7 @@
 # Lumen Leap
 
+![Decorative project illustration](docs/media/banner.svg)
+
 **Restore the light. Find the fireflies. Escape the garden.**
 
 A browser-based 3D adventure built with Three.js and JavaScript.
@@ -65,3 +67,5 @@ The project uses Three.js / WebGL, Vite and JavaScript ES modules, with browser-
 Lumen Leap extends JetBrains Academy's [game-course](https://github.com/jetbrains-academy/game-course) with a three-stage rescue objective, multiple environments, a summonable guardian, unlockable cosmetics, health and achievements. The original course and retained assets are credited; this is an extension rather than a claim of wholly original base assets.
 
 See [AI_USAGE.md](AI_USAGE.md), [ATTRIBUTION.md](ATTRIBUTION.md) and [LICENSE](LICENSE) for development transparency and licensing. JetBrains Academy's original course/base and retained assets are MIT-licensed (copyright 2025 JetBrains Academy). Dependencies retain their respective licenses.
+
+For historical implementation notes and release documents, see the [documentation index](docs/INDEX.md).
